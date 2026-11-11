@@ -2,7 +2,11 @@
 
 [Home](../README.md)
 
-## Measured validation
+## Latest Windows validation
+
+All 92 programs compiled with GCC 13.2.0 and strict warnings; 300 runtime checks passed using a PowerShell harness mirroring the supplied Python checker. Python was unavailable on this machine. The Windows GCC installation lacks libubsan, so sanitizer validation could not be repeated locally.
+
+## Recorded package validation
 
 | Check | Local result |
 |---|---|
@@ -13,7 +17,7 @@
 | Skipped test cases | 0 |
 
 Reproduce with `python3 tools/check.py` and `python3 tools/check.py --sanitize`.
-The runner verifies exit codes and selected output fragments. It checks a sample for each source, selected boundary cases, EOF and malformed numeric input. Missing sources and sources without test cases fail validation. These counts describe local runs; no GitHub workflow has been run during preparation.
+The runner verifies exit codes and selected output fragments. It checks a sample for each source, selected boundary cases, EOF and malformed numeric input. Missing sources and sources without test cases fail validation. The table below records the supplied package results; it is not a live CI status. The workflow runs on pushes and pull requests.
 
 ## Input and numerical limits
 
@@ -30,6 +34,6 @@ The scholarship example retains the original exclusion of exactly 3.90. Confirm 
 
 ## Platforms and attribution
 
-Executed on Linux with GCC. Windows and macOS commands are provided but were not run on those systems. Python helpers require Python 3.9 or newer. Original personal-information content remains in place. No license or authorship has been invented.
+The supplied package records Linux GCC results. Windows GCC compilation and runtime checks have since been repeated as described above; macOS commands have not been verified here. Python helpers require Python 3.9 or newer. Original personal-information content remains in place. No license or authorship has been invented.
 
 Passing these checks establishes the tested behavior; it is not a guarantee of zero defects for all inputs.
