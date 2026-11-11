@@ -1,0 +1,11 @@
+# Local build products
+build/
+*.exe
+*.o
+*.obj
+*.out
+*.layout
+*.depend
+__pycache__/
+.DS_Store
+Thumbs.db
