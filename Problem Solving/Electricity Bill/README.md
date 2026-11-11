@@ -2,8 +2,14 @@
 
 [Module](../README.md) · [Home](../../README.md)
 
-[Open source](ElectricityBill.c)
+**C11 exercise** · [View source](ElectricityBill.c)
 
-Sample input: `150`
+## Example
 
-Expected output includes: `850.00`
+**Input** `150`
+
+**Expected output includes** `850.00`
+
+## Run and explore
+
+Use the [compilation guide](../../README.md#run-your-first-program) with the source file linked above. Run the sample first, then change one input and trace how the calculation or decision responds.
