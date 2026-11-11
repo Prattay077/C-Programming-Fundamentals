@@ -2,11 +2,15 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-20 independent programs. Compile each source separately.
+Start with the essentials: read values, work with C data types, and express familiar calculations as small, independent programs.
+
+**20 standalone C programs** · Compile one source file at a time.
+
+## Exercise index
 
 | Program | Sample input | Expected output includes |
 |---|---|---|
-| [ASCIIValue](ASCIIValue.c) | `A` | `A=65` |
+| [ASCII Value](ASCIIValue.c) | `A` | `A=65` |
 | [Add Two Numbers](AddTwoNumbers.c) | `12 8` | `Sum = 20` |
 | [Area Of Circle](AreaOfCircle.c) | `2` | `12.57` |
 | [Area Of Rectangle](AreaOfRectangle.c) | `4 5` | `20.00` |
@@ -29,8 +33,16 @@
 
 ## Run an example
 
-```bash
-python3 tools/run.py "Basic Programs/ASCIIValue.c"
+From the repository root, using GCC in Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+gcc -std=c11 -Wall -Wextra -Wpedantic "Basic Programs/ASCIIValue.c" -lm -o build/example.exe
+.\build\example.exe
 ```
 
-On Windows, use `py` instead of `python3`. See the quality notes for input assumptions.
+For Linux, macOS and the optional Python helper, see the [quick start](../README.md#run-your-first-program).
+
+## Practise with purpose
+
+Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
