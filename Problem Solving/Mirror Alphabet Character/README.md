@@ -2,8 +2,14 @@
 
 [Module](../README.md) · [Home](../../README.md)
 
-[Open source](MirrorAlphabetCharacter.c)
+**C11 exercise** · [View source](MirrorAlphabetCharacter.c)
 
-Sample input: `a`
+## Example
 
-Expected output includes: `is 'z'`
+**Input** `a`
+
+**Expected output includes** `is 'z'`
+
+## Run and explore
+
+Use the [compilation guide](../../README.md#run-your-first-program) with the source file linked above. Run the sample first, then change one input and trace how the calculation or decision responds.
