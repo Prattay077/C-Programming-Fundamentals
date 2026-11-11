@@ -41,7 +41,7 @@ gcc -std=c11 -Wall -Wextra -Wpedantic "Basic Programs/ASCIIValue.c" -lm -o build
 .\build\example.exe
 ```
 
-For Linux, macOS and the optional Python helper, see the [quick start](../README.md#run-your-first-program).
+For Linux and macOS commands, see the [quick start](../README.md#run-your-first-program).
 
 ## Practise with purpose
 
