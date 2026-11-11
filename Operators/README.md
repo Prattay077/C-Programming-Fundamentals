@@ -2,7 +2,11 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-9 independent programs. Compile each source separately.
+Explore how C evaluates expressions. Practise arithmetic, comparison and logical operators, then see how precedence changes the result.
+
+**9 standalone C programs** · Compile one source file at a time.
+
+## Exercise index
 
 | Program | Sample input | Expected output includes |
 |---|---|---|
@@ -18,8 +22,16 @@
 
 ## Run an example
 
-```bash
-python3 tools/run.py "Operators/ArithmeticOperations.c"
+From the repository root, using GCC in Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+gcc -std=c11 -Wall -Wextra -Wpedantic "Operators/ArithmeticOperations.c" -lm -o build/example.exe
+.\build\example.exe
 ```
 
-On Windows, use `py` instead of `python3`. See the quality notes for input assumptions.
+For Linux, macOS and the optional Python helper, see the [quick start](../README.md#run-your-first-program).
+
+## Practise with purpose
+
+Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
