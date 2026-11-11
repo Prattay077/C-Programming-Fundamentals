@@ -13,7 +13,7 @@
 
 This repository brings together the programming exercises for **Introduction to Computer Systems (ICS)**. It follows a simple progression: read input, work with values, make decisions, and combine those ideas to solve practical problems.
 
-Every exercise is a standalone C program with its own `main`. Browse a topic, compile one file, and compare the result with the documented example. The collection includes sample inputs, expected outputs and automated checks to make that process repeatable.
+Every exercise is a standalone C program with its own `main`. Browse a topic, compile one file, and compare the result with the documented example. The collection includes sample inputs and expected outputs to guide your practice.
 
 ## The collection
 
@@ -29,7 +29,7 @@ Start with Basic Programs if you are new to C. Each module links directly to its
 
 ## Run your first program
 
-You need **GCC or another C11 compiler**. Run these commands from the repository root. Python is optional; it is used only by the convenience and validation tools.
+You need **GCC or another C11 compiler**. Run these commands from the repository root. No additional runtime or scripting language is needed.
 
 ### Windows · PowerShell
 
@@ -58,19 +58,6 @@ Sum = 20
 
 Compile each exercise separately: the files are independent programs, not parts of one application.
 
-<details>
-<summary><strong>Optional: run an exercise with the Python helper</strong></summary>
-
-With Python 3.9+ and GCC available on PATH:
-
-```bash
-python3 tools/run.py "Basic Programs/AddTwoNumbers.c"
-```
-
-On Windows, use `py` in place of `python3` if the Python launcher is installed.
-
-</details>
-
 ## Make each exercise count
 
 1. **Read** the source and predict the output before running it.
@@ -78,27 +65,17 @@ On Windows, use `py` in place of `python3` if the Python launcher is installed.
 3. **Explain** the calculation or decision in your own words.
 4. **Refine** one part and check that the expected behaviour still holds.
 
-## Validation
+## Check your understanding
 
-The complete collection passed **92 C11 compilations and 300 runtime checks** in the latest Windows validation. Compilation uses `-Wall -Wextra -Wpedantic -Werror`; runtime checks cover sample outputs, selected boundaries, missing input and malformed numeric input.
-
-To run the supplied checker with Python and GCC:
-
-```bash
-python3 tools/check.py
-python3 tools/check.py --sanitize
-```
-
-The sanitizer command requires a compiler with the undefined-behaviour sanitizer runtime. The included [GitHub Actions workflow](.github/workflows/c-checks.yml) runs that check on Ubuntu. See [quality notes](docs/QUALITY.md) for platform details and known limits.
+Compile with warnings enabled, run the documented sample, then try a boundary case. Compare the result with the source before changing the program. See [quality notes](docs/QUALITY.md) for input assumptions and numerical limits.
 
 ## Reference
 
 | Resource | Purpose |
 |---|---|
 | [Exercise catalog](docs/EXERCISES.md) | Sample inputs and expected output fragments for all 92 programs |
-| [Quality notes](docs/QUALITY.md) | Validation results, input assumptions and numerical limits |
+| [Quality notes](docs/QUALITY.md) | Input assumptions, numerical limits and manual checks |
 | [Contributing](CONTRIBUTING.md) | Guidance for a focused, testable improvement |
-| [Test cases](tests/cases.json) | The reproducible cases used by the checker |
 | [Change log](docs/CHANGELOG.md) | Notes on the prepared collection |
 
 ## Context and attribution
