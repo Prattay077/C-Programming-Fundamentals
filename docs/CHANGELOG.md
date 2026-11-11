@@ -2,6 +2,14 @@
 
 [Home](../README.md)
 
+## C-only repository
+
+- Removed scripting helpers, automated test data and the test workflow.
+- Kept all 92 C exercises, documented samples and direct compiler instructions.
+- Simplified the README and contribution guide for manual practice.
+
+Earlier entries below describe the original package preparation.
+
 ## Refined edition
 
 - Replaced the front page with a restrained navy, teal and ivory visual identity and an editable SVG banner.
