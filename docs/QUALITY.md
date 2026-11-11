@@ -2,22 +2,9 @@
 
 [Home](../README.md)
 
-## Latest Windows validation
+## Manual checks
 
-All 92 programs compiled with GCC 13.2.0 and strict warnings; 300 runtime checks passed using a PowerShell harness mirroring the supplied Python checker. Python was unavailable on this machine. The Windows GCC installation lacks libubsan, so sanitizer validation could not be repeated locally.
-
-## Recorded package validation
-
-| Check | Local result |
-|---|---|
-| C11 compilation with GCC | 92/92 programs |
-| Warnings treated as errors | Passed |
-| Normal runtime checks | 300 passed |
-| Undefined-behavior sanitizer checks | 300 passed |
-| Skipped test cases | 0 |
-
-Reproduce with `python3 tools/check.py` and `python3 tools/check.py --sanitize`.
-The runner verifies exit codes and selected output fragments. It checks a sample for each source, selected boundary cases, EOF and malformed numeric input. Missing sources and sources without test cases fail validation. The table below records the supplied package results; it is not a live CI status. The workflow runs on pushes and pull requests.
+Compile one source at a time with a C11 compiler and warnings enabled. Run its documented sample from the [exercise catalog](EXERCISES.md), then try a relevant boundary such as zero, equal values or a category threshold. The repository contains C exercises and documentation; no automated test runner is required.
 
 ## Input and numerical limits
 
@@ -34,6 +21,6 @@ The scholarship example retains the original exclusion of exactly 3.90. Confirm 
 
 ## Platforms and attribution
 
-The supplied package records Linux GCC results. Windows GCC compilation and runtime checks have since been repeated as described above; macOS commands have not been verified here. Python helpers require Python 3.9 or newer. Original personal-information content remains in place. No license or authorship has been invented.
+The 92 programs were compiled and checked on Windows with GCC before this documentation update. Platform and numerical assumptions still apply. Original personal-information content remains in place. No license or authorship has been invented.
 
-Passing these checks establishes the tested behavior; it is not a guarantee of zero defects for all inputs.
+A successful sample run does not guarantee correct behaviour for every possible input.
