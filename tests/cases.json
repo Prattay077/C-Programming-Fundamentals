@@ -1,0 +1,1114 @@
+[
+  {
+    "source": "Basic Programs/ASCIIValue.c",
+    "stdin": "A\n",
+    "contains": [
+      "A=65"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AddTwoNumbers.c",
+    "stdin": "12 8\n",
+    "contains": [
+      "Sum = 20"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AreaOfCircle.c",
+    "stdin": "2\n",
+    "contains": [
+      "12.57"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AreaOfRectangle.c",
+    "stdin": "4 5\n",
+    "contains": [
+      "20.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AverageOfThreeNumbers.c",
+    "stdin": "2 4 6\n",
+    "contains": [
+      "4.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/CelsiusToFahrenheit.c",
+    "stdin": "0\n",
+    "contains": [
+      "32.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/DaysConversion.c",
+    "stdin": "400\n",
+    "contains": [
+      "Weeks = 5"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/InputOutput.c",
+    "stdin": "20\n",
+    "contains": [
+      "Your age is 20"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/MathFunctions.c",
+    "stdin": "-2.3\n",
+    "contains": [
+      "Floor: -3"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/PersonalInformation.c",
+    "stdin": "\n",
+    "contains": [
+      "Your Name"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/PowerAndSquareRoot.c",
+    "stdin": "4 2\n",
+    "contains": [
+      "Square root of x: 2.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/PreviousNextCharacter.c",
+    "stdin": "B\n",
+    "contains": [
+      "Next character: C"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/PrintVariable.c",
+    "stdin": "3 2.5 A\n",
+    "contains": [
+      "The character value: A"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/RectangleAreaPerimeter.c",
+    "stdin": "\n",
+    "contains": [
+      "Area of the rectangle = 35"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/SecondsConversion.c",
+    "stdin": "3661\n",
+    "contains": [
+      "Minutes = 1"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/SimpleInterest.c",
+    "stdin": "1000 5 2\n",
+    "contains": [
+      "100.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/SwapUsingTemp.c",
+    "stdin": "3 7\n",
+    "contains": [
+      "a = 7"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/SwapWithoutTemp.c",
+    "stdin": "3 7\n",
+    "contains": [
+      "b = 3"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/TimeConversion.c",
+    "stdin": "3661\n",
+    "contains": [
+      "1 hours, 1 minutes, 1 seconds"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/TypeCasting.c",
+    "stdin": "5 2 A\n",
+    "contains": [
+      "Quotient = 2.50"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/AbsoluteValue.c",
+    "stdin": "-7\n",
+    "contains": [
+      "Absolute value: 7"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/CenturyYear.c",
+    "stdin": "1900\n",
+    "contains": [
+      "1900 is a century year"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/CountPositiveNegative.c",
+    "stdin": "-2 0 3 -1 5\n",
+    "contains": [
+      "Positive numbers: 2"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/DetermineAMorPM.c",
+    "stdin": "12\n",
+    "contains": [
+      "PM"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/DivisibilityCheck.c",
+    "stdin": "55\n",
+    "contains": [
+      "Divisible by both"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/EligibilityCheck.c",
+    "stdin": "18 60\n",
+    "contains": [
+      "Eligible"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/EvenOrOdd.c",
+    "stdin": "-3\n",
+    "contains": [
+      "Odd number"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/GradeCalculator.c",
+    "stdin": "80\n",
+    "contains": [
+      "Grade: A+"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/GreaterOfTwoNumbers.c",
+    "stdin": "4 4\n",
+    "contains": [
+      "Both numbers are equal"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/HighestOfFiveWithoutLoop.c",
+    "stdin": "1 8 3 8 2\n",
+    "contains": [
+      "Input position: 2"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/LargestOfThreeNumbers.c",
+    "stdin": "4 9 2\n",
+    "contains": [
+      "Largest = 9"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/LargestUsingNestedIf.c",
+    "stdin": "4 9 2\n",
+    "contains": [
+      "Largest = 9"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/LeapCenturyYear.c",
+    "stdin": "2000\n",
+    "contains": [
+      "2000 is a leap century year."
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/LeapYear.c",
+    "stdin": "1900\n",
+    "contains": [
+      "Not a leap year"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/MultipleOf7.c",
+    "stdin": "14\n",
+    "contains": [
+      "14 is a multiple of 7"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/PassOrFail.c",
+    "stdin": "40\n",
+    "contains": [
+      "Pass"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/PointQuadrant.c",
+    "stdin": "0 0\n",
+    "contains": [
+      "Origin"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/PositiveNegativeZero.c",
+    "stdin": "0\n",
+    "contains": [
+      "Zero"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/ProfitOrLoss.c",
+    "stdin": "100 120\n",
+    "contains": [
+      "Profit = 20.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/PythagoreanTriplet.c",
+    "stdin": "5 3 4\n",
+    "contains": [
+      "Pythagorean triplet"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/RoundWithoutRoundFunction.c",
+    "stdin": "-2.5\n",
+    "contains": [
+      "Rounded integer: -3"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/ScholarshipEligibility.c",
+    "stdin": "3.95 12 11\n",
+    "contains": [
+      "100% scholarship"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/SpecialCharacterUsingASCIIValue.c",
+    "stdin": "@\n",
+    "contains": [
+      "special character"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/TriangleTypeBySides.c",
+    "stdin": "3 3 3\n",
+    "contains": [
+      "Equilateral Triangle"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/TriangleValidityByAngles.c",
+    "stdin": "60 60 60\n",
+    "contains": [
+      "Valid triangle"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/UppercaseOrLowercase.c",
+    "stdin": "A\n",
+    "contains": [
+      "Uppercase"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/ValidTriangle.c",
+    "stdin": "3 4 5\n",
+    "contains": [
+      "Valid triangle"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/VotingEligibility.c",
+    "stdin": "18\n",
+    "contains": [
+      "Eligible"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/VowelOrConsonant.c",
+    "stdin": "e\n",
+    "contains": [
+      "Vowel"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/character.c",
+    "stdin": "7\n",
+    "contains": [
+      "digit"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/ArithmeticOperations.c",
+    "stdin": "9 4\n",
+    "contains": [
+      "Remainder = 1"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/CompareTwoNumbers.c",
+    "stdin": "5 5\n",
+    "contains": [
+      "Equal: 1"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/DivisionAndModulus.c",
+    "stdin": "9 4\n",
+    "contains": [
+      "Quotient = 2"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/ExpressionEvaluation.c",
+    "stdin": "2 3 4\n",
+    "contains": [
+      "Result = 14"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/IncrementDecrementOperators.c",
+    "stdin": "\n",
+    "contains": [
+      "x++: 10"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/LogicalOperators.c",
+    "stdin": "\n",
+    "contains": [
+      "AND = 1"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/MultipleConditions.c",
+    "stdin": "18 60\n",
+    "contains": [
+      "Both conditions"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/OperatorPrecedence.c",
+    "stdin": "\n",
+    "contains": [
+      "With parentheses = 30"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/PowerUsingPow.c",
+    "stdin": "2 3\n",
+    "contains": [
+      "8.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/ASCII Arithmetic Operations/ASCIIArithmeticOperations.c",
+    "stdin": "A B\n",
+    "contains": [
+      "Sum of ASCII values: 131"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/BMI Calculator/BMICalculator.c",
+    "stdin": "70 1.75\n",
+    "contains": [
+      "22.86"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Cylinder Volume/CylinderVolume.c",
+    "stdin": "2 3\n",
+    "contains": [
+      "37.70"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Electricity Bill/ElectricityBill.c",
+    "stdin": "150\n",
+    "contains": [
+      "850.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Electricity Bill Calculation Using Slabs and Surcharge/ElectricityBillSlabs.c",
+    "stdin": "300\n",
+    "contains": [
+      "354.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Evaluate Floating Point Expression/EvaluateFloatingPointExpression.c",
+    "stdin": "\n",
+    "contains": [
+      "23.842857"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Evaluate Three Expressions/EvaluateThreeExpressions.c",
+    "stdin": "2 3 5\n",
+    "contains": [
+      "Z = 25"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Find the Middle Number/MiddleOfThreeNumbers.c",
+    "stdin": "3 1 2\n",
+    "contains": [
+      "The middle number is: 2"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/First And Last/FirstAndLast.c",
+    "stdin": "1 2 3\n",
+    "contains": [
+      "Last Value = 3"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Mirror Alphabet Character/MirrorAlphabetCharacter.c",
+    "stdin": "a\n",
+    "contains": [
+      "is 'z'"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/PC Discount Calculator/PCDiscountCalculator.c",
+    "stdin": "65001\n",
+    "contains": [
+      "Discount applied: 4875.07"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Perfect Square/PerfectSquareUsingSqrt.c",
+    "stdin": "144\n",
+    "contains": [
+      "144 is a perfect square."
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Purchase Discount/PurchaseDiscount.c",
+    "stdin": "100\n",
+    "contains": [
+      "5% discount"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Quadratic Equation/QuadraticEquation.c",
+    "stdin": "1 -3 2\n",
+    "contains": [
+      "x1 = 2.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Reverse Number/ReverseNumber.c",
+    "stdin": "120\n",
+    "contains": [
+      "Reversed number = 21"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Temperature Classification/TemperatureClassification.c",
+    "stdin": "25\n",
+    "contains": [
+      "Warm"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Terminal Velocity/TerminalVelocity.c",
+    "stdin": "10 2 3\n",
+    "contains": [
+      "v = 16"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Toggle Character Case/ToggleCharacterCase.c",
+    "stdin": "A\n",
+    "contains": [
+      "Result = a"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Vehicle Speed Classification/VehicleSpeedClassification.c",
+    "stdin": "80\n",
+    "contains": [
+      "NORMAL"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/BankingMenu.c",
+    "stdin": "3 500\n",
+    "contains": [
+      "New balance = 4500.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/DayOfWeek.c",
+    "stdin": "1\n",
+    "contains": [
+      "Sunday"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/DaysInMonth.c",
+    "stdin": "2 2000\n",
+    "contains": [
+      "Number of days = 29"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/GradeCategory.c",
+    "stdin": "100\n",
+    "contains": [
+      "Grade: A"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/MenuDrivenCalculator.c",
+    "stdin": "4 8 2\n",
+    "contains": [
+      "Result = 4.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/MonthName.c",
+    "stdin": "12\n",
+    "contains": [
+      "December"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/NestedSwitchCase.c",
+    "stdin": "1 2\n",
+    "contains": [
+      "You selected Coffee"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/OddEvenUsingSwitch.c",
+    "stdin": "-3\n",
+    "contains": [
+      "Odd"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/RestaurantMenu.c",
+    "stdin": "1 2\n",
+    "contains": [
+      "Total bill = 500 Tk"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/SimpleCalculator.c",
+    "stdin": "8 / 2\n",
+    "contains": [
+      "Result = 4.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/StudentServiceMenu.c",
+    "stdin": "1\n",
+    "contains": [
+      "CSE 1110"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/Traffic Light Simulation/TrafficLightSwitch.c",
+    "stdin": "r\n",
+    "contains": [
+      "STOP"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/UnitConverter.c",
+    "stdin": "2 32\n",
+    "contains": [
+      "Celsius = 0.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/VowelConsonant.c",
+    "stdin": "A\n",
+    "contains": [
+      "Vowel"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AddTwoNumbers.c",
+    "stdin": "2147483647 1\n",
+    "contains": [
+      "2147483648"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/AbsoluteValue.c",
+    "stdin": "-2147483648\n",
+    "contains": [
+      "2147483648"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/SwapWithoutTemp.c",
+    "stdin": "2147483647 1\n",
+    "contains": [
+      "b = 2147483647"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/ArithmeticOperations.c",
+    "stdin": "-2147483648 -1\n",
+    "contains": [
+      "Division = 2147483648"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/DivisionAndModulus.c",
+    "stdin": "-2147483648 -1\n",
+    "contains": [
+      "Quotient = 2147483648"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Operators/DivisionAndModulus.c",
+    "stdin": "1 0\n",
+    "contains": [
+      "Divisor cannot be zero."
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Perfect Square/PerfectSquareUsingSqrt.c",
+    "stdin": "-4\n",
+    "contains": [
+      "not a perfect square"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Perfect Square/PerfectSquareUsingSqrt.c",
+    "stdin": "0\n",
+    "contains": [
+      "0 is a perfect square"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Perfect Square/PerfectSquareUsingSqrt.c",
+    "stdin": "2147395600\n",
+    "contains": [
+      "is a perfect square"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/PC Discount Calculator/PCDiscountCalculator.c",
+    "stdin": "40000\n",
+    "contains": [
+      "Final cost: 40000.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/PC Discount Calculator/PCDiscountCalculator.c",
+    "stdin": "80000\n",
+    "contains": [
+      "Discount applied: 7200.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/LeapYear.c",
+    "stdin": "2000\n",
+    "contains": [
+      "Leap year"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/DaysInMonth.c",
+    "stdin": "2 1900\n",
+    "contains": [
+      "Number of days = 28"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/TriangleTypeBySides.c",
+    "stdin": "2147483647 2147483647 2147483647\n",
+    "contains": [
+      "Equilateral"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/TriangleValidityByAngles.c",
+    "stdin": "0 90 90\n",
+    "contains": [
+      "Invalid triangle"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/PythagoreanTriplet.c",
+    "stdin": "2147483647 2147483647 2147483647\n",
+    "contains": [
+      "Not a Pythagorean"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/RoundWithoutRoundFunction.c",
+    "stdin": "2147483648\n",
+    "contains": [
+      "outside the int range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Conditional Statements/RoundWithoutRoundFunction.c",
+    "stdin": "-2147483648\n",
+    "contains": [
+      "-2147483648"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Conditional Statements/RoundWithoutRoundFunction.c",
+    "stdin": "nan\n",
+    "contains": [
+      "Input must be finite"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/AreaOfCircle.c",
+    "stdin": "-2\n",
+    "contains": [
+      "outside the valid range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/AreaOfCircle.c",
+    "stdin": "nan\n",
+    "contains": [
+      "Input must be finite"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/AreaOfRectangle.c",
+    "stdin": "-1 4\n",
+    "contains": [
+      "outside the valid range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/SimpleInterest.c",
+    "stdin": "-1 5 2\n",
+    "contains": [
+      "outside the valid range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Conditional Statements/DetermineAMorPM.c",
+    "stdin": "24\n",
+    "contains": [
+      "Invalid hour"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Quadratic Equation/QuadraticEquation.c",
+    "stdin": "0 2 3\n",
+    "contains": [
+      "must not be zero"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Quadratic Equation/QuadraticEquation.c",
+    "stdin": "1 0 1\n",
+    "contains": [
+      "no real roots"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Find the Middle Number/MiddleOfThreeNumbers.c",
+    "stdin": "2 2 3\n",
+    "contains": [
+      "distinct numbers"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Terminal Velocity/TerminalVelocity.c",
+    "stdin": "1 2 -1\n",
+    "contains": [
+      "Time cannot be negative"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Reverse Number/ReverseNumber.c",
+    "stdin": "0\n",
+    "contains": [
+      "Reversed number = 0"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/OddEvenUsingSwitch.c",
+    "stdin": "-2\n",
+    "contains": [
+      "Even"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Switch Case/SimpleCalculator.c",
+    "stdin": "1 / 0\n",
+    "contains": [
+      "Cannot divide by zero"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Electricity Bill Calculation Using Slabs and Surcharge/ElectricityBillSlabs.c",
+    "stdin": "50\n",
+    "contains": [
+      "30.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Electricity Bill Calculation Using Slabs and Surcharge/ElectricityBillSlabs.c",
+    "stdin": "150\n",
+    "contains": [
+      "120.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/Electricity Bill Calculation Using Slabs and Surcharge/ElectricityBillSlabs.c",
+    "stdin": "250\n",
+    "contains": [
+      "264.00"
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Basic Programs/AreaOfCircle.c",
+    "stdin": "3e38\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/AreaOfRectangle.c",
+    "stdin": "3e38 3e38\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/CelsiusToFahrenheit.c",
+    "stdin": "3e38\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/SimpleInterest.c",
+    "stdin": "3e38 3e38 3e38\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/PowerAndSquareRoot.c",
+    "stdin": "0 -1\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Operators/PowerUsingPow.c",
+    "stdin": "-2 0.5\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Operators/PowerUsingPow.c",
+    "stdin": "1e308 2\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/BMI Calculator/BMICalculator.c",
+    "stdin": "70 1e-30\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Cylinder Volume/CylinderVolume.c",
+    "stdin": "1e308 2\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Quadratic Equation/QuadraticEquation.c",
+    "stdin": "1 1e308 1\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Problem Solving/Quadratic Equation/QuadraticEquation.c",
+    "stdin": "1e-310 1 0\n",
+    "contains": [
+      "finite range"
+    ],
+    "exit": 1
+  },
+  {
+    "source": "Basic Programs/AverageOfThreeNumbers.c",
+    "stdin": "3e38 3e38 3e38\n",
+    "contains": [
+      "Average ="
+    ],
+    "exit": 0
+  },
+  {
+    "source": "Problem Solving/BMI Calculator/BMICalculator.c",
+    "stdin": "70 1e20\n",
+    "contains": [
+      "0.00"
+    ],
+    "exit": 0
+  }
+]
