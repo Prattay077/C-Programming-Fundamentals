@@ -2,8 +2,14 @@
 
 [Module](../README.md) · [Home](../../README.md)
 
-[Open source](FirstAndLast.c)
+**C11 exercise** · [View source](FirstAndLast.c)
 
-Sample input: `1 2 3`
+## Example
 
-Expected output includes: `Last Value = 3`
+**Input** `1 2 3`
+
+**Expected output includes** `Last Value = 3`
+
+## Run and explore
+
+Use the [compilation guide](../../README.md#run-your-first-program) with the source file linked above. Run the sample first, then change one input and trace how the calculation or decision responds.
