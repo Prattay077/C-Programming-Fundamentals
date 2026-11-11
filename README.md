@@ -1,65 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="ICS — A clear foundation in C" width="100%">
+  <img src="assets/banner.svg" alt="Introduction to Computer Systems — Foundations in C" width="100%">
 </p>
 
-<p align="center"><strong>Read the code. Test the idea. Understand the result.</strong></p>
-<p align="center">C11 &nbsp; / &nbsp; 92 independent exercises &nbsp; / &nbsp; No external C dependencies</p>
-<p align="center"><a href="#the-collection">Explore</a> &nbsp; · &nbsp; <a href="#start-in-one-minute">Quick start</a> &nbsp; · &nbsp; <a href="docs/EXERCISES.md">Examples</a> &nbsp; · &nbsp; <a href="docs/QUALITY.md">Validation</a></p>
+<h1 align="center">Introduction to Computer Systems</h1>
+<p align="center">A practical collection of C exercises, from first input to confident problem solving.</p>
+<p align="center"><strong>C11</strong> &nbsp; / &nbsp; <strong>92 programs</strong> &nbsp; / &nbsp; <strong>5 modules</strong></p>
+<p align="center"><a href="#the-collection">Explore the collection</a> &nbsp; · &nbsp; <a href="#run-your-first-program">Run a program</a> &nbsp; · &nbsp; <a href="docs/EXERCISES.md">Browse examples</a></p>
 
 ---
 
-## A small program can teach a lasting idea
+## Build understanding, one program at a time
 
-A collection of 92 independent C programs for Introduction to Computer Systems. Start with console input, work through expressions and decisions, and apply the ideas to small practical problems.
+This repository brings together the programming exercises for **Introduction to Computer Systems (ICS)**. It follows a simple progression: read input, work with values, make decisions, and combine those ideas to solve practical problems.
 
-Each source file has one purpose, its own `main`, and a sample to try. The layout keeps the code close to the concept, so it is easy to browse, run and revise.
+Every exercise is a standalone C program with its own `main`. Browse a topic, compile one file, and compare the result with the documented example. The collection includes sample inputs, expected outputs and automated checks to make that process repeatable.
 
 ## The collection
 
-| Step | Module | Programs | Focus |
-|:---:|---|:---:|---|
-| 01 | [Basic Programs](Basic%20Programs/README.md) | 20 | Input, types, conversions and formulas |
-| 02 | [Operators](Operators/README.md) | 9 | Arithmetic, comparison and logical expressions |
-| 03 | [Conditional Statements](Conditional%20Statements/README.md) | 30 | Branching, classification and boundary cases |
-| 04 | [Switch Case](Switch%20Case/README.md) | 14 | Menus, calculators and structured choices |
-| 05 | [Problem Solving](Problem%20Solving/README.md) | 19 | Billing, discounts, number logic and equations |
+| Module | Programs | What you will practise |
+|---|:---:|---|
+| **01 · [Basic Programs](Basic%20Programs/README.md)** | 20 | Console input, data types, conversions and everyday formulas |
+| **02 · [Operators](Operators/README.md)** | 9 | Arithmetic, comparisons, logical expressions and precedence |
+| **03 · [Conditional Statements](Conditional%20Statements/README.md)** | 30 | Branching, classification, eligibility and boundary conditions |
+| **04 · [Switch Case](Switch%20Case/README.md)** | 14 | Structured choices, interactive menus and small calculators |
+| **05 · [Problem Solving](Problem%20Solving/README.md)** | 19 | Number logic, equations, measurements, billing and discounts |
 
-## Start in one minute
+Start with Basic Programs if you are new to C. Each module links directly to its source files and includes examples you can try immediately.
 
-You need a C11 compiler such as GCC. The optional helpers require Python 3.9 or newer, with the compiler available on PATH.
+## Run your first program
 
-From the repository root:
+You need **GCC or another C11 compiler**. Run these commands from the repository root. Python is optional; it is used only by the convenience and validation tools.
 
-```bash
-python3 tools/run.py "Basic Programs/AddTwoNumbers.c"
-```
-
-```text
-Enter two integers: 12 8
-Sum = 20
-```
-
-<details>
-<summary><strong>Windows PowerShell</strong></summary>
-
-With Python and GCC installed:
-
-```powershell
-py tools/run.py "Basic Programs/AddTwoNumbers.c"
-```
-
-Without Python:
+### Windows · PowerShell
 
 ```powershell
 New-Item -ItemType Directory -Force build | Out-Null
 gcc -std=c11 -Wall -Wextra -Wpedantic "Basic Programs/AddTwoNumbers.c" -o build/add.exe
-.uilddd.exe
+.\build\add.exe
 ```
 
-</details>
-
-<details>
-<summary><strong>Compile directly on Linux or macOS</strong></summary>
+### Linux · macOS
 
 ```bash
 mkdir -p build
@@ -67,47 +47,64 @@ gcc -std=c11 -Wall -Wextra -Wpedantic "Basic Programs/AddTwoNumbers.c" -lm -o bu
 ./build/add
 ```
 
-Use `clang` in place of `gcc` if that is your installed compiler. Math examples require `-lm` on systems with a separate math library.
+Use `clang` instead of `gcc` if that is your installed compiler. Keep `-lm` for math exercises on systems with a separate math library.
+
+**Example session**
+
+```text
+Enter two integers: 12 8
+Sum = 20
+```
+
+Compile each exercise separately: the files are independent programs, not parts of one application.
+
+<details>
+<summary><strong>Optional: run an exercise with the Python helper</strong></summary>
+
+With Python 3.9+ and GCC available on PATH:
+
+```bash
+python3 tools/run.py "Basic Programs/AddTwoNumbers.c"
+```
+
+On Windows, use `py` in place of `python3` if the Python launcher is installed.
 
 </details>
 
-> Compile one exercise at a time. These programs each define `main`; they are not intended to be linked into a single application.
+## Make each exercise count
 
-## Learn by changing one thing
+1. **Read** the source and predict the output before running it.
+2. **Run** the documented example, then try a boundary such as zero or equal values.
+3. **Explain** the calculation or decision in your own words.
+4. **Refine** one part and check that the expected behaviour still holds.
 
-| Try this | Look for this |
-|---|---|
-| Predict the sample result before running | Whether your mental model matches the code |
-| Replace a positive value with zero | How boundary conditions change the result |
-| Enter text where a number is expected | How input errors are handled |
-| Change an operator or comparison | Which branch or calculation changes |
-| Add a test for your change | Whether the behavior stays reproducible |
+## Validation
 
-## Check your work
+The complete collection passed **92 C11 compilations and 300 runtime checks** in the latest Windows validation. Compilation uses `-Wall -Wextra -Wpedantic -Werror`; runtime checks cover sample outputs, selected boundaries, missing input and malformed numeric input.
+
+To run the supplied checker with Python and GCC:
 
 ```bash
 python3 tools/check.py
 python3 tools/check.py --sanitize
 ```
 
-The checker compiles every included source with `-Wall -Wextra -Wpedantic -Werror`, then checks sample cases, selected boundaries and invalid input. It fails if a test refers to a missing source or a source has no sample test. The sanitizer option adds undefined-behavior diagnostics.
+The sanitizer command requires a compiler with the undefined-behaviour sanitizer runtime. The included [GitHub Actions workflow](.github/workflows/c-checks.yml) runs that check on Ubuntu. See [quality notes](docs/QUALITY.md) for platform details and known limits.
 
-See the [validation notes](docs/QUALITY.md) for measured results and remaining limits. A GitHub Actions workflow is included; hosted execution starts only after you publish the repository.
+## Reference
 
-## Find your way
-
-| Resource | What it contains |
+| Resource | Purpose |
 |---|---|
-| [Exercise catalog](docs/EXERCISES.md) | Inputs and actual sample outputs for every included program |
-| [Quality notes](docs/QUALITY.md) | Checks, assumptions and platform limits |
-| [Change log](docs/CHANGELOG.md) | What changed in this edition |
-| [Contributing](CONTRIBUTING.md) | A short guide to a focused improvement |
-| [Test cases](tests/cases.json) | Reproducible inputs and expected results |
+| [Exercise catalog](docs/EXERCISES.md) | Sample inputs and expected output fragments for all 92 programs |
+| [Quality notes](docs/QUALITY.md) | Validation results, input assumptions and numerical limits |
+| [Contributing](CONTRIBUTING.md) | Guidance for a focused, testable improvement |
+| [Test cases](tests/cases.json) | The reproducible cases used by the checker |
+| [Change log](docs/CHANGELOG.md) | Notes on the prepared collection |
 
-## Scope and attribution
+## Context and attribution
 
-This is a learning collection for C fundamentals. Billing rates, grades and eligibility rules are classroom examples. Original personal-information details and assignment rules are retained from the supplied source. No new authorship or license claim is introduced.
+These are learning exercises. Grading scales, billing rates and eligibility rules reflect classroom examples. Original assignment details and personal-information examples are retained; the collection does not claim new authorship of those materials or add a license on their behalf.
 
 ---
 
-<p align="center"><sub>A foundation built through practice.</sub></p>
+<p align="center"><sub>Read carefully. Practise deliberately. Understand the result.</sub></p>
