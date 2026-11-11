@@ -2,7 +2,11 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-14 independent programs. Compile each source separately.
+Organise a fixed set of choices with switch statements. Work through menus, conversions, calculators and simple simulations.
+
+**14 standalone C programs** · Compile one source file at a time.
+
+## Exercise index
 
 | Program | Sample input | Expected output includes |
 |---|---|---|
@@ -23,8 +27,16 @@
 
 ## Run an example
 
-```bash
-python3 tools/run.py "Switch Case/BankingMenu.c"
+From the repository root, using GCC in Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+gcc -std=c11 -Wall -Wextra -Wpedantic "Switch Case/BankingMenu.c" -lm -o build/example.exe
+.\build\example.exe
 ```
 
-On Windows, use `py` instead of `python3`. See the quality notes for input assumptions.
+For Linux, macOS and the optional Python helper, see the [quick start](../README.md#run-your-first-program).
+
+## Practise with purpose
+
+Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
