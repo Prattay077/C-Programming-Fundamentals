@@ -2,8 +2,14 @@
 
 [Module](../README.md) · [Home](../../README.md)
 
-[Open source](MiddleOfThreeNumbers.c)
+**C11 exercise** · [View source](MiddleOfThreeNumbers.c)
 
-Sample input: `3 1 2`
+## Example
 
-Expected output includes: `The middle number is: 2`
+**Input** `3 1 2`
+
+**Expected output includes** `The middle number is: 2`
+
+## Run and explore
+
+Use the [compilation guide](../../README.md#run-your-first-program) with the source file linked above. Run the sample first, then change one input and trace how the calculation or decision responds.
