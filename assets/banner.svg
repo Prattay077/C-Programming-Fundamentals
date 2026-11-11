@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+<title id="title">ICS — A clear foundation in C</title><desc id="desc">An independent C programming exercise collection, from first input to practical problem solving.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081722"/><stop offset=".55" stop-color="#102c38"/><stop offset="1" stop-color="#17464b"/></linearGradient><linearGradient id="accent"><stop stop-color="#81e3cb"/><stop offset="1" stop-color="#d8c49e"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#c9ece7" stroke-opacity=".045"/></pattern></defs>
+<rect width="1440" height="520" rx="24" fill="url(#bg)"/><rect width="1440" height="520" rx="24" fill="url(#grid)"/>
+<path d="M878 0L1120 520M1038 0L1280 520M1198 0L1440 520" stroke="#9cd4c7" stroke-opacity=".08"/>
+<rect x="64" y="56" width="36" height="3" fill="url(#accent)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif"><text x="116" y="64" fill="#a8c6cc" font-size="14" letter-spacing="3">INTRODUCTION TO COMPUTER SYSTEMS</text>
+<text x="60" y="210" fill="#f6f1e6" font-size="116" font-weight="bold" letter-spacing="-6">ICS</text>
+<text x="66" y="280" fill="#f6f1e6" font-size="38" font-weight="bold">A clear foundation in C.</text>
+<text x="67" y="324" fill="#a8c6cc" font-size="20">Small programs. Clear logic. Practical understanding.</text>
+<path d="M66 370H782" stroke="#769d9f" stroke-opacity=".3"/>
+<text x="66" y="414" fill="#81e3cb" font-size="16" letter-spacing="2">C11</text><text x="150" y="414" fill="#a8c6cc" font-size="16">92 EXERCISES</text><text x="350" y="414" fill="#a8c6cc" font-size="16">ONE PROGRAM AT A TIME</text>
+<text x="66" y="466" fill="#71969d" font-size="12" letter-spacing="2">READ THE CODE / TEST THE IDEA / MAKE IT YOURS</text>
+<rect x="930" y="114" width="440" height="300" rx="16" fill="#081923" stroke="#466768"/>
+<path d="M930 164H1370" stroke="#35545d"/><text x="955" y="146" font-family="DejaVu Sans Mono, monospace" fill="#9fb7be" font-size="14">hello.c</text><text x="1277" y="146" fill="#81e3cb" font-size="12">C / 001</text>
+<g font-family="DejaVu Sans Mono, monospace" font-size="19"><text x="956" y="211" fill="#82cece">#include &lt;stdio.h&gt;</text><text x="956" y="253" fill="#ead8b4">int main(void)</text><text x="956" y="285" fill="#afc8cf">{</text><text x="978" y="319" fill="#e5ecec">puts("Start here.");</text><text x="978" y="353" fill="#82cece">return 0;</text><text x="956" y="385" fill="#afc8cf">}</text></g></g></svg>
