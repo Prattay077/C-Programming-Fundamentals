@@ -1,16 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
-<title id="title">ICS — A clear foundation in C</title><desc id="desc">An independent C programming exercise collection, from first input to practical problem solving.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset=".55" stop-color="#142a3b"/><stop offset="1" stop-color="#234b55"/></linearGradient><linearGradient id="accent"><stop stop-color="#8bd5ca"/><stop offset="1" stop-color="#e6c995"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#c9ece7" stroke-opacity=".045"/></pattern></defs>
-<rect width="1440" height="520" rx="24" fill="url(#bg)"/><rect width="1440" height="520" rx="24" fill="url(#grid)"/>
-<path d="M878 0L1120 520M1038 0L1280 520M1198 0L1440 520" stroke="#9cd4c7" stroke-opacity=".08"/>
-<rect x="64" y="56" width="36" height="3" fill="url(#accent)"/>
-<g font-family="DejaVu Sans, Arial, sans-serif"><text x="116" y="64" fill="#b4c9d4" font-size="14" letter-spacing="3">INTRODUCTION TO COMPUTER SYSTEMS</text>
-<text x="60" y="210" fill="#f7f3eb" font-size="116" font-weight="bold" letter-spacing="-6">ICS</text>
-<text x="66" y="280" fill="#f7f3eb" font-size="38" font-weight="bold">Foundations in C.</text>
-<text x="67" y="324" fill="#b4c9d4" font-size="20">From first input to practical problem solving.</text>
-<path d="M66 370H782" stroke="#769d9f" stroke-opacity=".3"/>
-<text x="66" y="414" fill="#8bd5ca" font-size="16" letter-spacing="2">C11</text><text x="150" y="414" fill="#b4c9d4" font-size="16">92 EXERCISES</text><text x="350" y="414" fill="#b4c9d4" font-size="16">ONE PROGRAM AT A TIME</text>
-<text x="66" y="466" fill="#9bb5c2" font-size="12" letter-spacing="2">READ / PRACTISE / UNDERSTAND</text>
-<rect x="930" y="114" width="440" height="300" rx="16" fill="#101c2c" stroke="#385565"/>
-<path d="M930 164H1370" stroke="#35545d"/><text x="955" y="146" font-family="DejaVu Sans Mono, monospace" fill="#9fb7be" font-size="14">hello.c</text><text x="1277" y="146" fill="#8bd5ca" font-size="12">C / 001</text>
-<g font-family="DejaVu Sans Mono, monospace" font-size="19"><text x="956" y="211" fill="#82cece">#include &lt;stdio.h&gt;</text><text x="956" y="253" fill="#ead8b4">int main(void)</text><text x="956" y="285" fill="#afc8cf">{</text><text x="978" y="319" fill="#e5ecec">puts("Start here.");</text><text x="978" y="353" fill="#82cece">return 0;</text><text x="956" y="385" fill="#afc8cf">}</text></g></g></svg>
+<title id="title">C Programming Fundamentals</title>
+<desc id="desc">A forest-green and ivory cover for 92 C exercises across five introductory modules.</desc>
+<defs>
+  <linearGradient id="forest" x2="1" y2="1"><stop stop-color="#092e28"/><stop offset="1" stop-color="#175345"/></linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c2e7c9" opacity=".13"/></pattern>
+  <clipPath id="round"><rect width="1440" height="520" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1440" height="520" fill="#f4f3e9"/>
+<path d="M0 0H955L865 520H0Z" fill="url(#forest)"/>
+<path d="M700 0H955L865 520H700Z" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="58" y="52" width="112" height="30" rx="15" fill="#d8ef86"/>
+<text x="114" y="73" text-anchor="middle" fill="#113d31" font-size="13" font-weight="700" letter-spacing="2">THE BASICS</text>
+<text x="189" y="73" fill="#afd2c1" font-size="13" letter-spacing="3">A PRACTICAL BEGINNING</text>
+<text x="54" y="190" fill="#faf9ee" font-size="76" font-weight="700" letter-spacing="-3">C Programming</text>
+<text x="56" y="272" fill="#d8ef86" font-size="76" font-weight="700" letter-spacing="-3">Fundamentals</text>
+<text x="60" y="325" fill="#d2e5d9" font-size="23">Start simple. Think clearly. Build confidence.</text>
+<path d="M60 371H779" stroke="#95b9a6" stroke-opacity=".4"/>
+<text x="60" y="418" fill="#faf9ee" font-size="29" font-weight="600">92</text>
+<text x="110" y="417" fill="#afd2c1" font-size="14" letter-spacing="1">EXERCISES</text>
+<text x="303" y="418" fill="#faf9ee" font-size="29" font-weight="600">05</text>
+<text x="353" y="417" fill="#afd2c1" font-size="14" letter-spacing="1">MODULES</text>
+<text x="551" y="418" fill="#faf9ee" font-size="29" font-weight="600">C11</text>
+<text x="621" y="417" fill="#afd2c1" font-size="14" letter-spacing="1">STANDARD</text>
+<text x="60" y="477" fill="#a8caba" font-size="12" letter-spacing="3">INPUT → EXPRESSION → DECISION → SOLUTION</text>
+<text x="1000" y="76" fill="#386454" font-size="13" font-weight="600" letter-spacing="3">YOUR STARTING POINT</text>
+<text x="995" y="209" fill="#123f32" font-size="142" font-weight="700" letter-spacing="-8">C<tspan fill="#83a54c">.</tspan></text>
+<path d="M1000 243H1375" stroke="#cbd5c3"/>
+<text x="1000" y="289" fill="#75934e" font-size="15">01</text><text x="1042" y="289" fill="#254e3e" font-size="18">Understand the input.</text>
+<text x="1000" y="335" fill="#75934e" font-size="15">02</text><text x="1042" y="335" fill="#254e3e" font-size="18">Follow the logic.</text>
+<text x="1000" y="381" fill="#75934e" font-size="15">03</text><text x="1042" y="381" fill="#254e3e" font-size="18">Explain the result.</text>
+<rect x="998" y="433" width="374" height="42" rx="8" fill="#e3ead8"/>
+<text x="1185" y="460" text-anchor="middle" fill="#3d6148" font-size="14" letter-spacing="1">ONE PROGRAM. ONE CLEAR IDEA.</text>
+</g></g></svg>
