@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="C Programming Fundamentals" width="100%"></p>
+
 # C-Programming-Fundamentals
 
 My practice programs from learning the basics of C. There are 92 small programs, split into 5 folders by topic. Every program is a single `.c` file with its own `main`, so you can compile and run each one on its own.
