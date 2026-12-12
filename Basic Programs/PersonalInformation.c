@@ -2,7 +2,7 @@
  * Personal Information
  * Module: Basic Programs
  * Sample input: none (fixed values)
- * Expected output includes: Your Name
+ * Expected output includes: Md. Nafis Imtiaj Prattay
  * Build this file independently; see the module README for details.
  */
 
@@ -10,10 +10,10 @@
 
 int main(void)
 {
-    printf("Name: Your Name\n");
-    printf("Student ID: XXXXXXXXXX\n");
+    printf("Name: Md. Nafis Imtiaj Prattay\n");
+    printf("Student ID: 0112420013\n");
     printf("Department: Computer Science and Engineering\n");
-    printf("University: Your University\n");
+    printf("University: United International University\n");
 
     return 0;
 }

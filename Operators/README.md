@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-Explore how C evaluates expressions. Practise arithmetic, comparison and logical operators, then see how precedence changes the result.
+Programs using arithmetic, comparison and logical operators, and one showing operator precedence.
 
-**9 standalone C programs** · Compile one source file at a time.
+9 programs. Compile one file at a time.
 
 ## Exercise index
 
@@ -22,16 +22,16 @@ Explore how C evaluates expressions. Practise arithmetic, comparison and logical
 
 ## Run an example
 
-From the repository root, using GCC in Windows PowerShell:
+From the repo folder, in PowerShell:
 
 ```powershell
-New-Item -ItemType Directory -Force build | Out-Null
-gcc -std=c11 -Wall -Wextra -Wpedantic "Operators/ArithmeticOperations.c" -lm -o build/example.exe
+mkdir build -Force
+gcc -std=c11 -Wall -Wextra "Operators/ArithmeticOperations.c" -lm -o build/example.exe
 .\build\example.exe
 ```
 
-For Linux and macOS commands, see the [quick start](../README.md#run-your-first-program).
+For Linux and macOS commands, see the [main README](../README.md#how-to-run).
 
-## Practise with purpose
+## Tip
 
-Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
+The table only shows part of the expected output. Try changing the input and check if the result matches what you expect. See the [notes](../docs/QUALITY.md) for input limits.

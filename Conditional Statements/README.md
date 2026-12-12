@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-Turn conditions into decisions. These exercises cover comparisons, classification, eligibility rules and the boundaries between branches.
+Programs using if, else if and nested if: comparing values, classifying numbers and checking eligibility.
 
-**30 standalone C programs** · Compile one source file at a time.
+30 programs. Compile one file at a time.
 
 ## Exercise index
 
@@ -43,16 +43,16 @@ Turn conditions into decisions. These exercises cover comparisons, classificatio
 
 ## Run an example
 
-From the repository root, using GCC in Windows PowerShell:
+From the repo folder, in PowerShell:
 
 ```powershell
-New-Item -ItemType Directory -Force build | Out-Null
-gcc -std=c11 -Wall -Wextra -Wpedantic "Conditional Statements/AbsoluteValue.c" -lm -o build/example.exe
+mkdir build -Force
+gcc -std=c11 -Wall -Wextra "Conditional Statements/AbsoluteValue.c" -lm -o build/example.exe
 .\build\example.exe
 ```
 
-For Linux and macOS commands, see the [quick start](../README.md#run-your-first-program).
+For Linux and macOS commands, see the [main README](../README.md#how-to-run).
 
-## Practise with purpose
+## Tip
 
-Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
+The table only shows part of the expected output. Try changing the input and check if the result matches what you expect. See the [notes](../docs/QUALITY.md) for input limits.

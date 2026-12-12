@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [All samples](../docs/EXERCISES.md)
 
-Bring input, expressions and decisions together. Apply the fundamentals to number puzzles, measurements, equations and classroom billing problems.
+Mixed problems that use everything from the earlier folders: equations, measurements, bills and number problems. Each program has its own folder.
 
-**19 standalone C programs** · Compile one source file at a time.
+19 programs. Compile one file at a time.
 
 ## Exercise index
 
@@ -32,16 +32,16 @@ Bring input, expressions and decisions together. Apply the fundamentals to numbe
 
 ## Run an example
 
-From the repository root, using GCC in Windows PowerShell:
+From the repo folder, in PowerShell:
 
 ```powershell
-New-Item -ItemType Directory -Force build | Out-Null
-gcc -std=c11 -Wall -Wextra -Wpedantic "Problem Solving/ASCII Arithmetic Operations/ASCIIArithmeticOperations.c" -lm -o build/example.exe
+mkdir build -Force
+gcc -std=c11 -Wall -Wextra "Problem Solving/ASCII Arithmetic Operations/ASCIIArithmeticOperations.c" -lm -o build/example.exe
 .\build\example.exe
 ```
 
-For Linux and macOS commands, see the [quick start](../README.md#run-your-first-program).
+For Linux and macOS commands, see the [main README](../README.md#how-to-run).
 
-## Practise with purpose
+## Tip
 
-Run a sample, predict what changes for a different input, and check the result against the source. The table shows expected output fragments, not necessarily the full console output. See [quality notes](../docs/QUALITY.md) for input assumptions.
+The table only shows part of the expected output. Try changing the input and check if the result matches what you expect. See the [notes](../docs/QUALITY.md) for input limits.

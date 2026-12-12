@@ -2,12 +2,10 @@
 
 [Home](README.md)
 
-Keep each change focused on one exercise or a clear documentation improvement.
+Found a bug or a better way to write something? Feel free to open an issue or a pull request.
 
-1. Preserve the exercise's learning objective and original attribution.
-2. Use C11, descriptive names and four-space indentation.
-3. Compile the changed source with warnings enabled.
-4. Run the documented sample and a relevant boundary case.
-5. Update the exercise README or catalog if the expected behaviour changes.
-
-Keep each program independently compilable. Do not commit executable files or the `build/` directory. Use a commit message that describes the specific addition or fix. Do not add a license on someone else's behalf.
+- Keep each change to one program.
+- Use C11 and 4-space indentation.
+- Compile with `-Wall -Wextra` and make sure there are no warnings.
+- If the output changes, update the sample in that folder's README and in `docs/EXERCISES.md`.
+- Don't commit `.exe` files or the `build/` folder.

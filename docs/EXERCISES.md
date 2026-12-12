@@ -2,7 +2,7 @@
 
 [Home](../README.md)
 
-Each sample below was executed from its corresponding source. Prompts and output are shown together; typed input is listed separately.
+Sample input and output for every program. The prompt and output are shown together, and the typed input is listed above it.
 
 ## ASCIIValue
 
@@ -145,10 +145,10 @@ Absolute value: 2.30
 
 **Output**
 ```text
-Name: Your Name
-Student ID: XXXXXXXXXX
+Name: Md. Nafis Imtiaj Prattay
+Student ID: 0112420013
 Department: Computer Science and Engineering
-University: Your University
+University: United International University
 ```
 
 ## Power And Square Root
